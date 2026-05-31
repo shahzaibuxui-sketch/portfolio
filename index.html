@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Shahzaib Waheed - Frontend Developer Portfolio. Modern, responsive web experiences with clean code.">
+    <title>Shahzaib Waheed | Frontend Developer</title>
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+    
+    <!-- Font Awesome 6 -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Navbar -->
+    <nav class="navbar">
+        <div class="container">
+            <a href="index.html" class="logo">&lt;SW /&gt;</a>
+            <ul class="nav-links">
+                <li><a href="index.html" class="active">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="projects.html">Projects</a></li>
+                <li><a href="skills.html">Skills</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-blobs">
+            <div class="blob blob-1"></div>
+            <div class="blob blob-2"></div>
+        </div>
+        <div class="hero-content container">
+            <div class="hero-tag">👋 Available for Work</div>
+            <h1>Shahzaib <span class="cyan">Waheed</span></h1>
+            <h2 class="hero-title"><span id="typedText"></span></h2>
+            <p class="hero-desc">I build modern, responsive and interactive web experiences with clean code and great attention to detail.</p>
+            <div class="hero-btns">
+                <a href="projects.html" class="btn-primary">View My Work</a>
+                <a href="contact.html" class="btn-outline">Hire Me</a>
+            </div>
+            <div class="hero-socials">
+                <a href="https://github.com/shahzaibuxui-sketch" target="_blank" rel="noopener noreferrer" aria-label="GitHub Profile"><i class="fab fa-github"></i></a>
+                <a href="https://www.linkedin.com/in/shahzaibwaheed/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn Profile"><i class="fab fa-linkedin"></i></a>
+                <a href="https://twitter.com" target="_blank" rel="noopener noreferrer" aria-label="Twitter Profile"><i class="fab fa-twitter"></i></a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Quick Stats Section -->
+    <section class="stats reveal">
+        <div class="container">
+            <div class="stats-grid">
+                <div class="stat-item">
+                    <h3>3+</h3>
+                    <p>Projects Completed</p>
+                </div>
+                <div class="stat-item">
+                    <h3>5+</h3>
+                    <p>Technologies</p>
+                </div>
+                <div class="stat-item">
+                    <h3>1+</h3>
+                    <p>Years Learning</p>
+                </div>
+                <div class="stat-item">
+                    <h3>100%</h3>
+                    <p>Passion for Code</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Featured Projects Preview -->
+    <section class="featured-projects reveal">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Featured Projects</h2>
+                <a href="projects.html" class="view-all-link">View All <i class="fas fa-arrow-right"></i></a>
+            </div>
+            <div class="projects-grid">
+                <!-- Project 1 -->
+                <article class="project-card" data-tech="javascript">
+                    <div class="project-img">
+                        <img src="https://images.unsplash.com/photo-1580519542036-c47de6196ba5?w=600&h=400&fit=crop" alt="Currency Converter">
+                        <div class="img-overlay"></div>
+                    </div>
+                    <div class="project-info">
+                        <h3>Currency Converter</h3>
+                        <p class="project-desc">A real-time currency converter supporting multiple currencies with live exchange rates and clean UI.</p>
+                        <div class="project-tags">
+                            <span class="project-tag">JavaScript</span>
+                            <span class="project-tag">HTML/CSS</span>
+                            <span class="project-tag">API</span>
+                        </div>
+                        <div class="project-links">
+                            <a href="https://github.com/shahzaibuxui-sketch/currency-converter" target="_blank" rel="noopener noreferrer"><i class="fab fa-github"></i> Code</a>
+                            <a href="https://shahzaibuxui-sketch.github.io/currency-converter" target="_blank" rel="noopener noreferrer"><i class="fas fa-external-link-alt"></i> Live</a>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Project 2 -->
+                <article class="project-card" data-tech="javascript">
+                    <div class="project-img">
+                        <img src="https://images.unsplash.com/photo-1484480974693-6ca0a78fb36b?w=600&h=400&fit=crop" alt="TaskFlow">
+                        <div class="img-overlay"></div>
+                    </div>
+                    <div class="project-info">
+                        <h3>TaskFlow</h3>
+                        <p class="project-desc">A task management app with local storage, priority levels and a clean intuitive interface for productivity.</p>
+                        <div class="project-tags">
+                            <span class="project-tag">JavaScript</span>
+                            <span class="project-tag">HTML/CSS</span>
+                            <span class="project-tag">LocalStorage</span>
+                        </div>
+                        <div class="project-links">
+                            <a href="https://github.com/shahzaibuxui-sketch/taskflow" target="_blank" rel="noopener noreferrer"><i class="fab fa-github"></i> Code</a>
+                            <a href="https://shahzaibuxui-sketch.github.io/taskflow" target="_blank" rel="noopener noreferrer"><i class="fas fa-external-link-alt"></i> Live</a>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Project 3 -->
+                <article class="project-card" data-tech="html-css">
+                    <div class="project-img">
+                        <img src="https://images.unsplash.com/photo-1556742049-0cfed4f6a45d?w=600&h=400&fit=crop" alt="StrikeGear">
+                        <div class="img-overlay"></div>
+                    </div>
+                    <div class="project-info">
+                        <h3>StrikeGear</h3>
+                        <p class="project-desc">A fully functional sports e-commerce website with cart system, product filters, promo codes and localStorage.</p>
+                        <div class="project-tags">
+                            <span class="project-tag">HTML</span>
+                            <span class="project-tag">CSS</span>
+                            <span class="project-tag">JavaScript</span>
+                        </div>
+                        <div class="project-links">
+                            <a href="https://github.com/shahzaibuxui-sketch/strikegear" target="_blank" rel="noopener noreferrer"><i class="fab fa-github"></i> Code</a>
+                            <a href="https://shahzaibuxui-sketch.github.io/strikegear" target="_blank" rel="noopener noreferrer"><i class="fas fa-external-link-alt"></i> Live</a>
+                        </div>
+                    </div>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Preview Strip -->
+    <section class="skills-preview reveal">
+        <div class="container">
+            <h2 class="section-title">Technologies I Use</h2>
+            <div class="skills-strip">
+                <span class="skill-pill">HTML</span>
+                <span class="skill-pill">CSS</span>
+                <span class="skill-pill">JavaScript</span>
+                <span class="skill-pill">React</span>
+                <span class="skill-pill">Bootstrap</span>
+                <span class="skill-pill">jQuery</span>
+                <span class="skill-pill">GitHub</span>
+                <span class="skill-pill">OOP</span>
+                <span class="skill-pill">DSA</span>
+                <span class="skill-pill">Figma</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="cta reveal">
+        <div class="container">
+            <div class="cta-card">
+                <h2>Let's Work Together</h2>
+                <p>Have a project in mind? I'd love to help bring it to life.</p>
+                <a href="contact.html" class="btn-primary">Get In Touch</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-socials">
+                <a href="https://github.com/shahzaibuxui-sketch" target="_blank" rel="noopener noreferrer" aria-label="GitHub"><i class="fab fa-github"></i></a>
+                <a href="https://www.linkedin.com/in/shahzaibwaheed/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn"><i class="fab fa-linkedin"></i></a>
+                <a href="https://twitter.com" target="_blank" rel="noopener noreferrer" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+            </div>
+            <p class="footer-copy">© 2026 Shahzaib Waheed. Built with ❤️</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
